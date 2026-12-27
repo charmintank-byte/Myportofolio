@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25265e"/><stop offset=".53" stop-color="#5354a4"/><stop offset="1" stop-color="#809bd2"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="530" y1="85" x2="660" y2="225" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff5bd"/><stop offset="1" stop-color="#ffc269"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="500" y1="165" x2="650" y2="247" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#c9d9fb"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v450H0z"/>
+  <g stroke="#e1e5ff" opacity=".16">
+    <circle cx="742" cy="12" r="105"/><circle cx="742" cy="12" r="132"/><circle cx="742" cy="12" r="160"/><circle cx="742" cy="12" r="190"/>
+    <path d="M0 364c134-50 191-28 287 22s220 53 329 8 151-44 184-39"/>
+  </g>
+  <rect x="91" y="37" width="618" height="382" rx="22" fill="#151746" opacity=".35" filter="url(#shadow)"/>
+  <rect x="88" y="28" width="624" height="384" rx="22" fill="#fff" fill-opacity=".15" stroke="#fff" stroke-opacity=".35"/>
+  <rect x="110" y="48" width="580" height="38" rx="19" fill="#26275e" fill-opacity=".42" stroke="#fff" stroke-opacity=".18"/>
+  <g stroke="#e4e8ff" stroke-width="2.5" stroke-linecap="round"><circle cx="132" cy="66" r="6"/><path d="m137 71 5 5"/></g>
+  <g font-family="Arial, sans-serif" fill="#f6f5ff">
+    <text x="153" y="72" font-size="15" opacity=".85">Search for a city</text>
+    <text x="119" y="125" font-size="12" font-weight="700" letter-spacing="2.2" fill="#d2d4ff">CURRENT WEATHER</text>
+    <text x="117" y="168" font-size="39" font-weight="700">London</text>
+    <text x="119" y="193" font-size="16" opacity=".8">England, United Kingdom</text>
+    <text x="115" y="263" font-size="68" font-weight="700">18°</text>
+    <text x="120" y="289" font-size="17">Partly cloudy</text>
+  </g>
+  <circle cx="573" cy="164" r="42" fill="#ffd680" opacity=".45" filter="url(#shadow)"/>
+  <g stroke="#ffdb91" stroke-width="4" stroke-linecap="round">
+    <path d="M573 102v-9m0 133v-9m-57-53h-9m132 0h-9m-97-40-7-7m93 94-7-7m0-80 7-7m-93 94 7-7"/>
+  </g>
+  <circle cx="573" cy="164" r="38" fill="url(#sun)"/>
+  <path d="M521 237a24 24 0 0 1-1-48 35 35 0 0 1 66-5 27 27 0 0 1 45 19 18 18 0 0 1-3 36z" fill="url(#cloud)"/>
+  <rect x="110" y="309" width="580" height="81" rx="13" fill="#26275e" fill-opacity=".35" stroke="#fff" stroke-opacity=".17"/>
+  <g font-family="Arial, sans-serif" fill="#f6f5ff">
+    <g font-size="12" opacity=".78"><text x="131" y="333">FEELS LIKE</text><text x="316" y="333">HUMIDITY</text><text x="496" y="333">WIND</text></g>
+    <g font-size="23" font-weight="700"><text x="131" y="365">17°</text><text x="316" y="365">68%</text><text x="496" y="365">12 km/h</text></g>
+  </g>
+  <path d="M294 324v50m180-50v50" stroke="#fff" stroke-opacity=".22"/>
+</svg>
