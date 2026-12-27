@@ -22,6 +22,7 @@
     <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5"/></symbol>
     <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z"/></symbol>
     <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
   </svg>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -123,7 +124,7 @@
         <div><p class="eyebrow section-kicker"><span>02</span> Introduction</p><h2 id="about-title">About me</h2></div>
         <div class="about-copy">
           <p>I’m Charmin, a Computer Science Engineering student at Symbiosis Institute of Technology in Pune. I enjoy building practical software, from Python projects to web applications backed by Supabase and PostgreSQL.</p>
-          <p>I’m growing my skills in algorithms, backend development and AI/ML. I learn by building projects and welcome opportunities to collaborate.</p>
+          <p>I’m growing my skills in algorithms, backend development and AI/ML, including hands-on exploration of AI agents and MongoDB. I learn by building projects and welcome opportunities to collaborate.</p>
           <div class="education"><span class="education-icon"><svg class="icon"><use href="#i-terminal"/></svg></span><div><strong>Symbiosis Institute of Technology</strong><span>Computer Science Engineering · 2026–2030 · Pune, India</span></div></div>
           <div class="education"><span class="education-icon"><svg class="icon"><use href="#i-spark"/></svg></span><div><strong>Claude Academy: Introduction to Claude Cowork</strong><span>Anthropic · Certificate</span></div></div>
         </div>
@@ -132,10 +133,29 @@
     <section class="section-block skills-section" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <div class="section-heading"><div><p class="eyebrow section-kicker"><span>03</span> Toolkit</p><h2 id="skills-title">Skills &amp; interests</h2></div></div>
+        <article class="agent-focus" aria-labelledby="agent-focus-title">
+          <div class="agent-focus-copy">
+            <p class="focus-label"><span class="focus-pulse"></span> Current learning focus</p>
+            <h3 id="agent-focus-title">AI agents with<br><span>MongoDB memory.</span></h3>
+            <p>I’m exploring how agents can use MongoDB to keep context, retrieve useful information, and support tool-driven workflows.</p>
+            <div class="tags focus-tags"><span>AI agents</span><span>MongoDB Atlas</span><span>Context &amp; retrieval</span></div>
+          </div>
+          <div class="agent-flow" role="img" aria-label="Concept diagram showing a request moving through an AI agent that reads and writes context in MongoDB before responding">
+            <div class="flow-caption"><span>AGENT WORKFLOW</span><span>01 — 04</span></div>
+            <div class="flow-line" aria-hidden="true"></div>
+            <div class="flow-nodes">
+              <div class="flow-node"><span class="flow-node-icon"><svg class="icon"><use href="#i-terminal"/></svg></span><span>Request</span></div>
+              <div class="flow-node flow-agent"><span class="flow-node-icon"><svg class="icon"><use href="#i-spark"/></svg></span><span>Agent</span></div>
+              <div class="flow-node flow-database"><span class="flow-node-icon"><svg class="icon"><use href="#i-database"/></svg></span><span>MongoDB</span></div>
+              <div class="flow-node"><span class="flow-node-icon"><svg class="icon"><use href="#i-arrow"/></svg></span><span>Response</span></div>
+            </div>
+            <div class="flow-note"><span class="flow-note-dot"></span> context in · useful action out</div>
+          </div>
+        </article>
         <div class="skills-grid">
           <article class="skill-card"><div class="skill-icon"><svg class="icon"><use href="#i-code"/></svg></div><h3>Programming</h3><p>Languages and problem solving</p><div class="tags"><span>Python</span><span>C++</span><span>C</span><span>OOP</span><span>Algorithms</span></div></article>
           <article class="skill-card"><div class="skill-icon"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Web development</h3><p>Interfaces and backend foundations</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span></div></article>
-          <article class="skill-card"><div class="skill-icon"><svg class="icon"><use href="#i-spark"/></svg></div><h3>AI &amp; developer tools</h3><p>Exploring AI-assisted workflows</p><div class="tags"><span>Generative AI</span><span>Prompt engineering</span><span>AI agents</span><span>Git</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><svg class="icon"><use href="#i-spark"/></svg></div><h3>AI &amp; developer tools</h3><p>Agents, data and AI-assisted workflows</p><div class="tags"><span>Generative AI</span><span>Prompt engineering</span><span>AI agents</span><span>MongoDB</span><span>Git</span></div></article>
         </div>
       </div>
     </section>
